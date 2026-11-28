@@ -2,7 +2,7 @@
 
 六叔（玄學版）喺數學模型版嘅完整統計引擎之上，加入玄學推算層：按攪珠日即時排盤（干支三柱、值神、沖煞、財神方位、黃道吉時）、生肖／五行號碼表、玄學融合評分（ACSM 60%＋玄學 40%），以及個人推算三套（八字、梅花易數、奇門遁甲）。僅供資訊及娛樂參考，不構成投注建議或中獎保證。
 
-**目前版本**：V2.0.4 ｜ **Android APK 下載**：https://github.com/07502229d/liu-shu-xuanxue/releases ｜ **數學模型版**：https://github.com/07502229d/liu-shu
+**目前版本**：V2.0.5 ｜ **Android APK 下載**：https://github.com/07502229d/liu-shu-xuanxue/releases ｜ **數學模型版**：https://github.com/07502229d/liu-shu
 
 ## V2.0（獨立 repo 首發）
 
